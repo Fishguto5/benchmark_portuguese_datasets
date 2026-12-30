@@ -1,0 +1,13 @@
+# Artigo científico
+2504.01930v1.pdf
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
